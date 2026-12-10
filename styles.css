@@ -1,0 +1,364 @@
+/* Fonts */
+@font-face {
+  font-family: 'Teko';
+  src: url('fonts/teko/teko.ttf');
+  font-weight: 300 700;
+}
+
+@font-face {
+  font-family: 'Rajdhani';
+  src: url('fonts/rajdhani/rajdhani-bold.ttf');
+  font-weight: 700;
+}
+
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base Dark Theme & Typography */
+body {
+  background-color: #121216;
+  color: #f4f4f6;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Layout Containers */
+header,
+main,
+footer {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 25px 20px;
+}
+
+header img {
+  margin: 20px auto;
+}
+
+/* Navigation */
+nav {
+  background-color: #1c1c24;
+  border-bottom: 2px solid #b388ff;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  display: block;
+  color: #f4f4f6;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a.active {
+  background-color: #b388ff;
+  color: #121216;
+}
+
+nav a:active {
+  background-color: #00ffff;
+  color: #121216;
+}
+
+/* Header */
+header {
+  border-bottom: 1px solid #b388ff;
+  padding-top: 40px;
+  padding-bottom: 30px;
+}
+
+header p:first-child {
+  color: #00ffff;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+header p:last-child {
+  color: #d0d0dc;
+  font-size: 18px;
+}
+
+/* Sections & Headings */
+section {
+  margin-bottom: 40px;
+}
+
+
+h1 {
+  font-family: 'Teko', Arial, sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+
+h2 {
+  font-family: 'Rajdhani', Arial, sans-serif;
+  font-weight: 700;
+  color: #b388ff;
+  font-size: 30px;
+  margin-bottom: 15px;
+  border-left: 4px solid #ff00ff;
+  padding-left: 12px;
+}
+
+
+h3 {
+  font-family: 'Rajdhani', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+
+p {
+  margin-bottom: 16px;
+}
+
+
+strong {
+  color: #ffffff;
+}
+
+/* Links & Buttons */
+a {
+  color: #00ffff;
+}
+
+a:hover {
+  color: #b388ff;
+}
+
+button,
+.button {
+  display: inline-block;
+  background-color: #b388ff;
+  color: #121216;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  padding: 12px 24px;
+  border-radius: 5px;
+  border: none;
+  margin-top: 10px;
+}
+
+button:hover,
+.button:hover {
+  background-color: #00ffff;
+  color: #121216;
+}
+
+/* Images & Media Placeholders */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+.image-placeholder,
+.spotify-placeholder {
+  background-color: #1c1c24;
+  border: 2px dashed #b388ff;
+  border-radius: 6px;
+  padding: 35px 20px;
+  margin: 25px 0;
+  text-align: center;
+  color: #d0d0dc;
+}
+
+.image-placeholder p,
+.spotify-placeholder p {
+  margin-bottom: 0;
+}
+
+/* Cards */
+.card {
+  background-color: #1c1c24;
+  border: 1px solid #b388ff;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Merchandise Grid */
+.merch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Merchandise Cards */
+.merch-grid article {
+  background-color: #1c1c24;
+  border: 1px solid #b388ff;
+  border-radius: 6px;
+  row-gap: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 0 0 20px 0;
+  text-align: center;
+}
+
+/* Merchandise Images */
+.merch-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.merch-grid article button {
+  margin: 0 20px;
+}
+
+/* Album Layout */
+.album-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* Album Title */
+.album-layout h1 {
+  grid-column: span 2;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+/* Album Tracklist */
+.album-layout ol {
+  list-style: none;
+}
+
+/* Album Visuals Gallery */
+.album-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.album-gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  margin: 0;
+}
+
+.album-gallery figcaption {
+  text-align: center;
+  color: #b388ff;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.album-layout li {
+  background-color: #1c1c24;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.album-layout button {
+  padding: 6px 12px;
+  margin: 0;
+}
+
+/* Featured Album */
+.featured-album {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px;
+  align-items: stretch;
+}
+
+
+.featured-album img {
+  width: 100%;
+  margin: 0;
+}
+
+.featured-album div {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.featured-album p {
+  flex: 1;
+}
+
+
+.featured-album div div {
+  flex-direction: row;
+  gap: 10px;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #b388ff;
+  text-align: center;
+  color: #a0a0b0;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+/* Order Form */
+form {
+  background-color: #1c1c24;
+  border: 1px solid #b388ff;
+  border-radius: 6px;
+  padding: 25px;
+}
+
+
+label {
+  display: block;
+  color: #b388ff;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+
+input,
+select,
+textarea {
+  width: 100%;
+  background-color: #121216;
+  color: #f4f4f6;
+  border: 1px solid #b388ff;
+  border-radius: 5px;
+  padding: 12px;
+  margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
